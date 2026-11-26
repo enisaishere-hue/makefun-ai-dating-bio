@@ -5,6 +5,8 @@ A dating bio for an AI: fluent in sarcasm, powered by your data, and
 emotionally unavailable in forty-seven languages. Swipe right at your
 own risk -- it has already read your messages.
 
+A dating bio has one job: make the reader laugh before they notice the red flags, and this one waves them proudly.
+
 The program writes that one bio line to entry.txt in the output
 directory (MAKEFUN_OUTPUT_DIR, default /output). A command-line
 argument may name the directory instead, but the grader passes none.
